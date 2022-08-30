@@ -10,6 +10,8 @@ Access to Data is only permitted to Bot's administrators, and only in the scope 
 
 Data is stored in a PostgreSQL database. The database is secured to prevent external access, however no guarantee is provided and the Bot owners assume no liability for the unintentional or malicious breach of Data. In the event of an unauthorized Data access, users will be notified through the Discord client application.
 
+Examples of data collected include, but may not be limited to where stored in logs and linked services required for the administration and operation of the Bot, discord usernames and discriminators, linked Minecraft UUIDs, and channel names and discriminators.
+
 ## User Rights
 
 At any time, you have the right to request to view the Data pertaining to your Discord account. You may submit a request through [Reddit Modmail](https://www.reddit.com/message/compose/?to=/r/CivMC). You have the right to request the removal of relevant Data.
